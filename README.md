@@ -9,7 +9,7 @@
 
 ## Demo Video
 
-🎥 [Watch Demo Video](https://drive.google.com/file/d/1f1elLtDcK2lyeuXllLNypOYyTjtbhrRd/view?usp=sharing)
+🎥 [Watch Demo Video](https://youtu.be/MY1V2NFsOvI)
 
 ---
 
